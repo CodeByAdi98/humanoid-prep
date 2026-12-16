@@ -1,0 +1,7 @@
+joint,min_deg,max_deg
+shoulder,-90,90
+elbow,0,135
+wrist,-60,60
+hip,-30,120
+knee,0,130
+ankle,-45,30
