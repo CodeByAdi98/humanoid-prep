@@ -1,0 +1,7 @@
+joint,min_rad,max_rad,range_deg,narrow
+shoulder,-1.571,1.571,180.0,
+elbow,0.0,2.356,135.0,
+wrist,-1.047,1.047,120.0,yes
+hip,-0.524,2.094,150.0,
+knee,0.0,2.269,130.0,
+ankle,-0.785,0.524,75.0,yes
